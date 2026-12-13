@@ -57,7 +57,7 @@ export const StatsHeader: React.FC<StatsHeaderProps> = ({
       <div className="bg-[#413829] text-[#f7f3e8] px-3 py-1.5 flex flex-wrap items-center justify-between gap-2 border-b-2 border-[#2b2419]">
         <div className="flex items-center gap-2">
           <span className="text-sm">🐾</span>
-          <span className="font-pixel text-[11px] text-[#ffde59] tracking-tight">RETRO ZOO TYCOON</span>
+          <span className="font-pixel text-[11px] text-[#ffde59] tracking-tight">PIXEL ZOO KINGDOM</span>
           <span className="font-retro text-xs text-[#e0d6be] hidden sm:inline">懷舊動物王國 v1.2</span>
         </div>
 

@@ -1,6 +1,5 @@
 {
-  "name": "Retro Zoo Tycoon - 懷舊動物王國",
-  "description": "經典 16-bit 復古點陣風網頁版動物園經營遊戲，內建 8-bit 音效、遊客 AI、自繪地圖與園區營收管理系統。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "像素動物王國 Pixel Zoo Kingdom",
+  "description": "原創 16-bit 復古點陣風動物園經營遊戲：8-bit 音效、遊客 AI、自繪地圖與園區營收管理。",
+  "requestFramePermissions": []
 }
