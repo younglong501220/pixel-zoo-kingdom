@@ -62,7 +62,7 @@ export const StatsHeader: React.FC<StatsHeaderProps> = ({
         </div>
 
         {/* Status Pills & Controls */}
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap justify-end items-center gap-2">
           {/* Weather */}
           <div className="flex items-center gap-1 bg-[#2e271c] px-2 py-0.5 border border-[#5d513d] text-[10px] font-retro">
             <span>{weatherIcons[weather].icon}</span>
